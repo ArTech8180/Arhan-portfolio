@@ -1,14 +1,28 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arhan Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <script src="ascii_data.js" defer></script>
   <script src="main.js" defer></script>
 </head>
-<body>
+<body class="gate-locked">
+
+  <div id="ascii-gate" class="ascii-gate">
+    <canvas id="ascii-canvas"></canvas>
+    <div class="gate-hud">
+      <p class="gate-prompt">Move cursor or swipe portrait to enter</p>
+      <div class="gate-progress-track">
+        <div id="gate-progress-fill" class="gate-progress-fill"></div>
+      </div>
+      <span id="gate-percent" class="gate-percent">0%</span>
+    </div>
+  </div>
 
   <nav class="navbar">
     <div class="nav-container">
@@ -24,14 +38,14 @@
 
   <section class="hero" id="hero">
   <div class="glass-card">
-    <img src="assets/My Photo/my_photo.png" class="profile-img">
+    <img src="assets/My Photo/sample.jpeg" class="profile-img">
     <h1>Arhan Inam</h1>
-    <p>Python Developer | Building My Own AI Assistant</p>
+    <p>Python Developer | Building AI programs and automations</p>
   </div>
 </section>
 
   
-<section class="skills">
+<section id="skills" class="skills">
   <h2>My Progress</h2>
 
   <div class="skill-card">
